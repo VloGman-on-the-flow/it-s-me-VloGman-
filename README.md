@@ -25,7 +25,7 @@ Ici, tu trouveras mes projets, mes idées et un peu de mon style.
 ---
 
 ## 📊 Statistiques GitHub
-![Stats GitHub](https://github-readme-stats.vercel.app/api?username=VloGman-on-the-flow&show_icons=true&theme=radical)
+![Stats GitHub](https://github-readme-stats.vercel.app/api?username=VloGman-on-the-flow&show_icons=true&theme=tokyonight)
 
 ![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=VloGman-on-the-flow&layout=compact&theme=radical)
 
