@@ -37,7 +37,7 @@ Ici, tu trouveras mes projets, mes idées et un peu de mon style.
 ---
 
 ## 📫 Me contacter
-- 💌 [Email](mailto:tonemail@example.com)
+- 💌 [Email](mailto:cresusdublack@gmail.com)
 - 🌐 [Portfolio](https://tonportfolio.com)
 - 🐦 [Twitter](https://twitter.com/tonpseudo)
 
