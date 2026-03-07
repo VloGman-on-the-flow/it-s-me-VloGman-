@@ -1,7 +1,10 @@
 # it-s-me-VloGman-
 Ma présentation OKLM
 
-# 👋 Salut, moi c’est **VloGman**
+# 👋 Salut, moi c’est **VloGman**                                                ## 🖼️ Mon image
+
+![MOI](https://files.catbox.moe/tzfrsp.jpg)
+
 
 Bienvenue sur mon univers GitHub ✨  
 Je suis passionné par la **création**, l’**exploration** et le **partage**.  
